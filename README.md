@@ -52,4 +52,5 @@ Preprocessed for machine learning pipeline
 This project simulates how intrusion detection systems (IDS) classify and flag malicious network traffic in real-world cybersecurity environments.
 
 👨‍💻 Author
+
 Harshal Navale
