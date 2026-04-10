@@ -23,36 +23,6 @@ Matplotlib
 Joblib
 
 
-📂 Project Structure
-
-AI-Cybersecurity-Threat-Detection/
-│
-├── assets/
-│   ├── confusion_matrix.png
-│   ├── threat_distribution.png
-│   └── alert_system.png
-│
-├── data/
-│   └── dataset.csv
-│
-├── models/
-│   └── pipeline.pkl
-│
-├── outputs/
-│   ├── confusion_matrix.png
-│   ├── threat_distribution.png
-│   └── alerts.log
-│
-├── src/
-│   ├── data_preprocessing.py
-│   ├── model_training.py
-│   ├── evaluate.py
-│   └── predict.py
-│
-├── main.py
-├── requirements.txt
-└── README.md
-
 📊 Model Performance
 Accuracy: ~99%
 Precision & Recall balanced
